@@ -6,7 +6,7 @@ const PRODUCTS = [
     price: 149,
     desc: "75% CNC aluminum gasket-mount board with pre-lubed linear violet switches.",
     specs: ["Layout: 75% (82 Keys)", "Polling: 8000Hz Wired / 2.4GHz", "Battery: 4000mAh (120 hrs)", "Hot-Swap: 5-pin South-Facing PCB"],
-    image: "https://github.com/aghilesbruh/AetherGear/blob/main/images.jpeg"
+    image: "images.jpeg"
   },
   {
     id: 2,
