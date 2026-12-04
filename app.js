@@ -67,7 +67,7 @@ function renderProducts(filter = "all") {
     <article class="product-card">
       <div>
         <div class="product-art" onclick="openSpecs(${product.id})" title="Click for full specs">
-          ${product.icon}
+                    ${product.image ? `<img src="${product.image}" alt="${product.name}" loading="lazy" />` : product.icon}
         </div>
         <span class="product-cat">${product.category}</span>
         <h3 class="product-title">${product.name}</h3>
